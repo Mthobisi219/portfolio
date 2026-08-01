@@ -1,0 +1,172 @@
+.contact {
+  min-height: 80vh;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 100px 80px;
+}
+
+.contact-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact-title h2 {
+  font-size: 40px;
+  color: #ffffff;
+}
+
+.contact-container {
+  display: flex;
+  gap: 50px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  flex: 1.2;
+}
+
+.contact-info h3 {
+  font-size: 28px;
+  color: #3b82f6;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  color: #94a3b8;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.info-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #1e293b;
+  padding: 18px 20px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+}
+
+.info-icon {
+  font-size: 24px;
+  color: #3b82f6;
+}
+
+.info-item h4 {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 2px;
+}
+
+.info-item p,
+.info-item a {
+  font-size: 16px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.info-item a:hover {
+  color: #3b82f6;
+}
+
+.repo-note {
+  margin-top: 30px;
+  background: rgba(234, 179, 8, 0.1);
+  border: 1px solid rgba(234, 179, 8, 0.3);
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.lock-icon {
+  font-size: 20px;
+  color: #facc15;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.repo-note p {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.repo-note strong {
+  color: #facc15;
+}
+
+.contact-links-card {
+  flex: 0.8;
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 40px 30px;
+  border: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-links-card h3 {
+  font-size: 24px;
+  color: #ffffff;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.social-links-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.social-btn.github {
+  background: #24292e;
+  color: #ffffff;
+  border: 1px solid #444c56;
+}
+
+.social-btn.github:hover {
+  background: #333940;
+  transform: translateY(-2px);
+}
+
+.social-btn.linkedin {
+  background: #0a66c2;
+  color: #ffffff;
+}
+
+.social-btn.linkedin:hover {
+  background: #084e96;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+}
